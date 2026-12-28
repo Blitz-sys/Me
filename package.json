@@ -1,10 +1,22 @@
 {
   "name": "me",
-  "version": "0.1.0",
+  "version": "1.2.0",
   "private": true,
   "source": "src/*.html",
   "scripts": {
     "dev": "bunx --silent live-server src --open=index.html",
-    "package": "bunx parcel build --public-url . --no-source-maps"
+    "package": "bunx parcel build --public-url . --no-source-maps",
+    "lint": "biome check src",
+    "fmt": "biome format --write src",
+    "typecheck": "bun check"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "live-server": "^1.2.2"
   }
 }

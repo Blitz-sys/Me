@@ -1,4 +1,11 @@
+@font-face {
+	font-family: "ibm-plex-sans";
+	src:
+	    url("../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2")
+	    url("../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff");
+}
 html {
+  font-family: "ibm-plex-sans", sans-serif;
   background-color: #f4f0e8;
 }
 body {
@@ -8,20 +15,24 @@ body {
   justify-content: center;
   align-items: center;
 }
+li {
+    list-style: none;
+}
+section,
 nav {
   border: solid;
   border-radius: 1em;
   background-color: #d8cfc0;
   margin-bottom: 2em;
 }
-nav a {
-  color: #526354;
-  margin-bottom: 1em;
-}
 a {
   display: inline-block;
   font-size: 1.5em;
   text-decoration: none;
+}
+nav a {
+  color: #526354;
+  margin-bottom: 1em;
 }
 h1,
 h2 {
